@@ -1,12 +1,41 @@
-# React + Vite
+# Binder Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A single‑page marketing site for the “Binder” brand. It features a hero section, an about section with CTA, a body section with feature cards and a waitlist banner, plus a footer with social and navigation links.
 
-Currently, two official plugins are available:
+## Tech Stack
+- React 19 + Vite
+- Tailwind CSS (PostCSS + Autoprefixer)
+- JavaScript (ESM), HTML, CSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+- Fully responsive single‑page layout
+- Componentized sections (Hero, About, Body, Footer)
+- Tailwind‑driven styling with custom gradients
+- CTA button interaction and waitlist banner
 
-## Expanding the ESLint configuration
+## Project Structure
+- [index.html](index.html): HTML shell
+- [src/main.jsx](src/main.jsx): React entry
+- [src/App.jsx](src/App.jsx): Page layout
+- [src/Hero.jsx](src/Hero.jsx): Hero + navigation
+- [src/About.jsx](src/About.jsx): About section + CTA button
+- [src/Body.jsx](src/Body.jsx): Cards, steps, and waitlist CTA
+- [src/footer.jsx](src/footer.jsx): Footer
+- [src/index.css](src/index.css): Tailwind base + global styles
+- [tailwind.config.js](tailwind.config.js): Tailwind theme config
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Scripts
+- `npm run dev` — start dev server
+- `npm run build` — build for production
+- `npm run preview` — preview production build
+- `npm run lint` — run ESLint
+
+## Getting Started
+1. Install dependencies: `npm install`
+2. Run dev server: `npm run dev`
+
+## Screenshots
+![Homepage Preview](src/assets/demo.png)
+
+## Notes
+- Images live in [src/assets](src/assets).
